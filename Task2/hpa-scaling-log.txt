@@ -1,0 +1,23 @@
+﻿Task2 HPA scaling test
+Started: 2026-03-11T19:26:29.8308978+03:00
+Port-forward check: HTTP 200
+2026-03-11T19:26:36.5694028+03:00 replicas=1 available=1 hpa_mem_util=11% hpa_current=1 hpa_desired=1
+2026-03-11T19:26:47.1640825+03:00 replicas=1 available=1 hpa_mem_util=11% hpa_current=1 hpa_desired=1
+2026-03-11T19:26:58.7044289+03:00 replicas=1 available=1 hpa_mem_util=11% hpa_current=1 hpa_desired=1
+2026-03-11T19:27:09.4985207+03:00 replicas=1 available=1 hpa_mem_util=11% hpa_current=1 hpa_desired=1
+2026-03-11T19:27:20.3853565+03:00 replicas=1 available=1 hpa_mem_util=11% hpa_current=1 hpa_desired=1
+2026-03-11T19:27:31.3164368+03:00 replicas=1 available=1 hpa_mem_util=11% hpa_current=1 hpa_desired=1
+2026-03-11T19:27:41.8645415+03:00 replicas=2 available=2 hpa_mem_util=146% hpa_current=1 hpa_desired=2
+2026-03-11T19:27:52.5249399+03:00 replicas=2 available=2 hpa_mem_util=146% hpa_current=1 hpa_desired=2
+2026-03-11T19:28:03.0885562+03:00 replicas=2 available=2 hpa_mem_util=146% hpa_current=2 hpa_desired=2
+2026-03-11T19:28:13.6430439+03:00 replicas=2 available=2 hpa_mem_util=146% hpa_current=2 hpa_desired=2
+2026-03-11T19:28:24.2384248+03:00 replicas=2 available=2 hpa_mem_util=146% hpa_current=2 hpa_desired=2
+2026-03-11T19:28:34.7946923+03:00 replicas=2 available=2 hpa_mem_util=146% hpa_current=2 hpa_desired=2
+2026-03-11T19:28:45.3896364+03:00 replicas=2 available=2 hpa_mem_util=78% hpa_current=2 hpa_desired=2
+2026-03-11T19:28:55.9906512+03:00 replicas=2 available=2 hpa_mem_util=78% hpa_current=2 hpa_desired=2
+2026-03-11T19:29:06.5682687+03:00 replicas=2 available=2 hpa_mem_util=78% hpa_current=2 hpa_desired=2
+2026-03-11T19:29:17.1110974+03:00 replicas=2 available=2 hpa_mem_util=78% hpa_current=2 hpa_desired=2
+2026-03-11T19:29:27.6708580+03:00 replicas=2 available=2 hpa_mem_util=78% hpa_current=2 hpa_desired=2
+2026-03-11T19:29:38.2418748+03:00 replicas=2 available=2 hpa_mem_util=78% hpa_current=2 hpa_desired=2
+2026-03-11T19:29:48.8631422+03:00 replicas=2 available=2 hpa_mem_util=78% hpa_current=2 hpa_desired=2
+2026-03-11T19:29:59.4052069+03:00 replicas=2 available=2 hpa_mem_util=78% hpa_current=2 hpa_desired=2

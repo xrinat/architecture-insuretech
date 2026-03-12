@@ -1,0 +1,10 @@
+Captured: 2026-03-11T19:33:07.3858682+03:00
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS     IMAGES                                         SELECTOR
+scaletestapp   2/2     2            2           15m   scaletestapp   ghcr.io/yandex-practicum/scaletestapp:latest   app=scaletestapp
+
+NAME                            READY   STATUS    RESTARTS   AGE     IP               NODE       NOMINATED NODE   READINESS GATES
+scaletestapp-65b6855997-vhddk   1/1     Running   0          5m27s   10.244.120.127   minikube   <none>           <none>
+scaletestapp-65b6855997-xr9wd   1/1     Running   0          15m     10.244.120.126   minikube   <none>           <none>
+
+NAME               REFERENCE                 TARGETS           MINPODS   MAXPODS   REPLICAS   AGE
+scaletestapp-hpa   Deployment/scaletestapp   memory: 46%/80%   1         10        2          15m
